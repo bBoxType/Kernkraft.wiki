@@ -2,7 +2,7 @@ Welcome to the Kernkraft wiki!
 
 This will be a documentation of the Kernkraft & Kernschmelze plugin suite.
 
-1. 1 [Kernkraft](#»Kernkraft«)
+1. 1 [Kernkraft](#kernkraft)
 1. 2 Features
 1. 3 Supported Scripts
 1. 4 Filters
@@ -10,7 +10,7 @@ This will be a documentation of the Kernkraft & Kernschmelze plugin suite.
 2. 1 Kernschmalze
 
 
-## »Kernkraft«
+## Kernkraft
 »Kernkraft« is a tool that might help you to be easily confronted with all the neccessary pairs your Font provides (no matter how extended the character set is). If you want to kern the glyph `k`, without any filtering checkboxes but `Skip Components` checked, you will get a tab with a bunch of stings like:
 ```
 __Letter:
