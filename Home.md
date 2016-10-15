@@ -99,7 +99,7 @@ The other settings are hopefully self explanatory. Let me know if you got any qu
 #### Error handling:
 - validate input glyph for being part of the font
 
-##### More: see changelog!
+##### More: see [Changelog](#https://github.com/carrois/Kernkraft/wiki/Changelog)
 
 ### Notes:
 
