@@ -2,12 +2,12 @@ Welcome to the Kernkraft wiki!
 
 This will be a documentation of the Kernkraft & Kernschmelze plugin suite.
 
-1.1 Kernkraft
-1.2 Features
-1.3 Supported Scripts
-1.4 Filters
-1.5 User Interface
-2.1 Kernschmalze
+1.1. Kernkraft
+1.2. Features
+1.3. Supported Scripts
+1.4. Filters
+1.5. User Interface
+2.1. Kernschmalze
 
 
 ## »Kernkraft«
