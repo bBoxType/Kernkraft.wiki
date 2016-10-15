@@ -2,8 +2,7 @@ Welcome to the Kernkraft wiki!
 
 This will be a documentation of the Kernkraft & Kernschmelze plugin suite.
 
-# »Kernkraft«
----
+## »Kernkraft«
 »Kernkraft« is a tool that might help you to be easily confronted with all the neccessary pairs your Font provides (no matter how extended the character set is). If you want to kern the glyph `k`, without any filtering checkboxes but `Skip Components` checked, you will get a tab with a bunch of stings like:
 ```
 __Letter:
@@ -49,6 +48,5 @@ The checkboxes help you to increase the speed of your workflow. In the very begi
 
 The other settings are hopefully self explanatory. Let me know if you got any questions.
 
-# »Kernschmelze«
----
+## »Kernschmelze«
 »Kernschmelze« is a tool that will help you interpolate the kerning (given a glyphs file with at least 2 masters). It uses the weight value to calculate, no further axes (e.g. width) are currently supported.
