@@ -108,3 +108,5 @@ The other settings are hopefully self explanatory. Let me know if you got any qu
 
 ## Kernschmelze
 »Kernschmelze« is a tool that will help you interpolate the kerning (given a glyphs file with at least 2 masters). It uses the weight value to calculate, no further axes (e.g. width) are currently supported.
+
+If you encounter any issues and want to open a pull request, please be sure to first check the [TODO](https://github.com/carrois/Kernkraft/wiki/TODO) if the problem or idea might be already on the list.
