@@ -56,8 +56,6 @@ The other settings are hopefully self explanatory. Let me know if you got any qu
 
 ## Features
 
-### Features:
-
 #### Scripts supported so far:
 - Latin
 - Cyrillic
