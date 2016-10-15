@@ -3,10 +3,9 @@ Welcome to the Kernkraft wiki!
 This will be a documentation of the Kernkraft & Kernschmelze plugin suite.
 
 1. [Kernkraft](#kernkraft)
-1. [Supported Scripts](#supported-scripts)
-1. [Filters](#filters)
-1. [User Interface[
-2. [Kernschmalze](#kernschmelze)
+2. [Features](#features)
+3. [User Interface](#)
+4. [Kernschmelze](#kernschmelze)
 
 
 ## Kernkraft
@@ -55,13 +54,17 @@ The checkboxes help you to increase the speed of your workflow. In the very begi
 
 The other settings are hopefully self explanatory. Let me know if you got any questions.
 
-## Supported Scripts
+## Features
+
+### Features:
+
+#### Scripts supported so far:
 - Latin
 - Cyrillic
 - Greek
 - Hebrew *(Under Construction)*
 
-## Filters
+#### Filters:
 - Include Other Scripts
 	E.g. when you deal with /A and it is also used in Greek and/or Cyrillic as /Alpha and /A-cy, you can see these in one go.
 - Skip categories (UI-Option)
@@ -75,6 +78,28 @@ The other settings are hopefully self explanatory. Let me know if you got any qu
 	- a) `HHOHA/a.sc/h.sc/o.sc/o.sc/i.sc` for iteratedGlyph = `UC`
 	- b) `/h.sc/h.sc/o.sc/h.sc/a.sc/a.sc/a.sc/h.sc/o.sc/o.sc/i.sc` for iteratedGlyph = `SC`
 - Skip Kerning Group Members (UI-Option) (2-way)
+
+#### Functions in new Tab(s):
+- Set point size (UI-option)
+- Set caret in optimal position (currently at the bottom)
+- Open Preview Panel (default size)
+- Set Text Tool
+- Hebrew inputGlyph triggers RTL writing direction
+	*under construction: Does it need to switch the kerning sides as well (?!), also the labels need to be written backwards.*
+
+#### User Interface:
+- GlyphPreview (best scale @ 1000 UPM):
+	Only-Components = Gray, Non-Exported = Orange
+- Display Kerning Groups in blue
+- Cycling through glyphs via Buttons or Cursor Keys
+- Fallback for Glyph Input when Glyph not in Font
+- Master Selection
+- Deactivate Reporter Plugins (speed up Glyphsapp)
+- Drawer with user-reminder for special Guests and Notepad
+- Save Settings and Notes
+
+#### Error handling:
+- validate input glyph for being part of the font
 
 ## Kernschmelze
 »Kernschmelze« is a tool that will help you interpolate the kerning (given a glyphs file with at least 2 masters). It uses the weight value to calculate, no further axes (e.g. width) are currently supported.
