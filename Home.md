@@ -101,5 +101,12 @@ The other settings are hopefully self explanatory. Let me know if you got any qu
 #### Error handling:
 - validate input glyph for being part of the font
 
+##### More: see changelog!
+
+### Notes:
+
+- NB: All glyphname checks might be checked against part of glyphname (eg. ampersand, ampersand.ss01, etc) -->
+- Keep in mind: Everything, but especially "SkipComponents" and "Skip Kernig" are Master-connected elements.
+
 ## Kernschmelze
 »Kernschmelze« is a tool that will help you interpolate the kerning (given a glyphs file with at least 2 masters). It uses the weight value to calculate, no further axes (e.g. width) are currently supported.
