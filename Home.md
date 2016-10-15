@@ -2,12 +2,11 @@ Welcome to the Kernkraft wiki!
 
 This will be a documentation of the Kernkraft & Kernschmelze plugin suite.
 
-1. 1 [Kernkraft](#kernkraft)
-1. 2 Features
-1. 3 Supported Scripts
-1. 4 Filters
-1. 5 User Interface
-2. 1 [Kernschmalze](#kernschmelze)
+1. [Kernkraft](#kernkraft)
+1. [Supported Scripts](#supported-scripts)
+1. [Filters](#filters)
+1. [User Interface[
+2. [Kernschmalze](#kernschmelze)
 
 
 ## Kernkraft
@@ -55,6 +54,27 @@ Putting the caret to the right hand side of the to-be-kerned-glyph (in this exam
 The checkboxes help you to increase the speed of your workflow. In the very beginning it could be useful to have `Skip already kerned pairs` unchecked. `Skip Components` and `Skip Kerning Group Members`could be checked in most cases. This means, that you are not confronted with duplicates of an already kerned pair (e.g. KA, KÄ, …). In case you want to see them anyway, uncheck these boxes.
 
 The other settings are hopefully self explanatory. Let me know if you got any questions.
+
+## Supported Scripts
+- Latin
+- Cyrillic
+- Greek
+- Hebrew *(Under Construction)*
+
+## Filters
+- Include Other Scripts
+	E.g. when you deal with /A and it is also used in Greek and/or Cyrillic as /Alpha and /A-cy, you can see these in one go.
+- Skip categories (UI-Option)
+	Check the categories that you don’t want to see in the new tab.
+- Skip SubCategories (Hardcoded)
+	There is a customizable list with exceptions.
+- Exclude `.tf` & `.tosf`
+- When Input = `LC`: Exclude `SC
+	(e.g. `nnona/a.sc annoi` does not make sense, does it?)
+- When Input = `SC`: Output -->
+	- a) `HHOHA/a.sc/h.sc/o.sc/o.sc/i.sc` for iteratedGlyph = `UC`
+	- b) `/h.sc/h.sc/o.sc/h.sc/a.sc/a.sc/a.sc/h.sc/o.sc/o.sc/i.sc` for iteratedGlyph = `SC`
+- Skip Kerning Group Members (UI-Option) (2-way)
 
 ## Kernschmelze
 »Kernschmelze« is a tool that will help you interpolate the kerning (given a glyphs file with at least 2 masters). It uses the weight value to calculate, no further axes (e.g. width) are currently supported.
