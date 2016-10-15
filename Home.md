@@ -7,7 +7,7 @@ This will be a documentation of the Kernkraft & Kernschmelze plugin suite.
 1. 3 Supported Scripts
 1. 4 Filters
 1. 5 User Interface
-2. 1 Kernschmalze
+2. 1 [Kernschmalze](#kernschmelze)
 
 
 ## Kernkraft
@@ -56,5 +56,5 @@ The checkboxes help you to increase the speed of your workflow. In the very begi
 
 The other settings are hopefully self explanatory. Let me know if you got any questions.
 
-## »Kernschmelze«
+## Kernschmelze
 »Kernschmelze« is a tool that will help you interpolate the kerning (given a glyphs file with at least 2 masters). It uses the weight value to calculate, no further axes (e.g. width) are currently supported.
