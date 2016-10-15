@@ -3,9 +3,10 @@ Welcome to the Kernkraft wiki!
 This is the documentation of the Kernkraft & Kernschmelze plugin suite. It is unde constant development (as the plugins are). Come back regularly to check back for news and detailed explanations of the tools. If you encounter any issues and want to open a pull request, please be sure to first check the [TODO](https://github.com/carrois/Kernkraft/wiki/TODO) if the problem or idea might be already on the list.
 
 1. [Kernkraft](#kernkraft)
-2. [Features](#features)
-3. [User Interface](#)
-4. [Kernschmelze](#kernschmelze)
+  1. [How To Use](#how-to-use)
+  2. [Features](#features)
+  3. [Notes](#notes)
+2. [Kernschmelze](#kernschmelze)
 
 
 ## Kernkraft
@@ -54,6 +55,9 @@ The checkboxes help you to increase the speed of your workflow. In the very begi
 
 The other settings are hopefully self explanatory. Let me know if you got any questions.
 
+## How To Use
+This is coming soon …
+
 ## Features
 
 #### Scripts supported so far:
@@ -101,7 +105,7 @@ The other settings are hopefully self explanatory. Let me know if you got any qu
 
 ##### More: see [Changelog](https://github.com/carrois/Kernkraft/wiki/Changelog)
 
-### Notes:
+## Notes
 
 - NB: All glyphname checks might be checked against part of glyphname (eg. ampersand, ampersand.ss01, etc) -->
 - Keep in mind: Everything, but especially "SkipComponents" and "Skip Kernig" are Master-connected elements.
