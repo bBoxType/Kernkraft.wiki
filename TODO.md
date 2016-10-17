@@ -1,3 +1,5 @@
+For everything else not listed here, [check the project!](https://github.com/carrois/Kernkraft/projects/1)
+
 #### Important
 
 - check `.fina`, `.init`, `.swsh`, etc (!)
