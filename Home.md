@@ -64,6 +64,7 @@ This is coming soon …
 - Latin
 - Cyrillic
 - Greek
+- Thai
 - Hebrew *(Under Construction)*
 
 #### Filters:
