@@ -1,3 +1,19 @@
+##### 1.9.9
+- New "Done" List, which automatically adds items with each Glyph to Tab(s).
+- Drawer remembers status now.
+
+##### 1.9.8
+- Add Thai to kernKit
+
+##### 1.9.7
+- updated deprecated Method layer.drawBezierPath w/ layer.completeBezierPath
+
+##### 1.9.6
+- Add editable Kering Group Text Boxes (commented out, not working here (just in the stand alone snippet))
+
+##### 1.9.4
+- Fix crash caused by function introduced in 1.9.2 with Glyphs builds below 911 (bypassing, thanks Botio)
+
 ##### 1.9.3
 - Add `Private Use` to the UI as an option to skip.
 
